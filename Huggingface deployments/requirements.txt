@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+torch
+torchaudio
+torchvision
+numpy
+scipy
+librosa
+soundfile
+pydub  
+fastdtw
+dtw-python
+matplotlib
+scikit-image

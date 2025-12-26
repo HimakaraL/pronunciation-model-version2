@@ -1,0 +1,166 @@
+{
+  "බල්ලා": {
+    "duration_s": 0.659625,
+    "phonemes": [
+      { "symbol": "බ", "start": 0.0, "end": 0.228803 },
+      { "symbol": "ල්", "start": 0.228803, "end": 0.363482 },
+      { "symbol": "ලා", "start": 0.363482, "end": 0.659625 }
+    ]
+  },
+  "ඉබ්බා": {
+    "duration_s": 0.724812,
+    "phonemes": [
+      { "symbol": "ඉ", "start": 0.0, "end": 0.184987 },
+      { "symbol": "බ්", "start": 0.184987, "end": 0.433038 },
+      { "symbol": "බා", "start": 0.433038, "end": 0.724812 }
+    ]
+  },
+  "දත්": {
+    "duration_s": 0.440937,
+    "phonemes": [
+      { "symbol": "ද", "start": 0.0, "end": 0.140953 },
+      { "symbol": "ත්", "start": 0.140953, "end": 0.440937 }
+    ]
+  },
+  "පොඩ්ඩක්": {
+    "duration_s": 0.685813,
+    "phonemes": [
+      { "symbol": "පො", "start": 0.0, "end": 0.171323},
+      { "symbol": "ඩ්", "start": 0.171323, "end": 0.328586 },
+      { "symbol": "ඩ", "start": 0.328586, "end": 0.597287 },
+      { "symbol": "ක්", "start": 0.597287, "end": 0.685813 }
+    ]
+  },
+  "සමනලයා": {
+    "duration_s": 1.011813,
+    "phonemes": [
+      { "symbol": "ස", "start": 0.0, "end": 0.166715 },
+      { "symbol": "ම", "start": 0.166715, "end": 0.324979 },
+      { "symbol": "න", "start": 0.324979, "end": 0.470950},
+      { "symbol": "ල", "start": 0.470950, "end": 0.632287 },
+      { "symbol": "යා", "start": 0.632287, "end": 1.011813 }
+    ]
+  },
+  "මදුරුවා": {
+    "duration_s": 0.851125,
+    "phonemes": [
+      { "symbol": "ම", "start": 0.0, "end": 0.292044 },
+      { "symbol": "දු", "start": 0.292044, "end": 0.404251 },
+      { "symbol": "රු", "start": 0.404251, "end": 0.604070 },
+      { "symbol": "වා", "start": 0.604070, "end": 0.851125 }
+    ]
+  },
+  "ලූනු": {
+    "duration_s": 0.623062,
+    "phonemes": [
+      { "symbol": "ලූ", "start": 0.0, "end": 0.241277 },
+      { "symbol": "නු", "start": 0.241277, "end": 0.623062 }
+    ]
+  },
+  "අන්නාසි": {
+    "duration_s": 0.929375,
+    "phonemes": [
+      { "symbol": "අ", "start": 0.0, "end": 0.175713 },
+      { "symbol": "න්", "start": 0.175713, "end": 0.330256 },
+      { "symbol": "නා", "start": 0.330256, "end": 0.700030 },
+      { "symbol": "සි", "start": 0.700030, "end": 0.929375 }
+    ]
+  },
+  "හාවා": {
+    "duration_s": 0.628125,
+    "phonemes": [
+      { "symbol": "හා", "start": 0.0, "end": 0.393061 },
+      { "symbol": "වා", "start": 0.393061, "end": 0.628125 }
+    ]
+  },
+  "යතුර": {
+    "duration_s": 0.698313,
+    "phonemes": [
+      { "symbol": "ය", "start": 0.0, "end": 0.296948 },
+      { "symbol": "තු", "start": 0.296948, "end": 0.464595 },
+      { "symbol": "ර", "start": 0.464595, "end": 0.698313 }
+    ]
+  },
+  "තරුව": {
+    "duration_s": 0.662125,
+    "phonemes": [
+      { "symbol": "ත", "start": 0.0, "end": 0.229983 },
+      { "symbol": "රු", "start": 0.229983, "end": 0.421072 },
+      { "symbol": "ව", "start": 0.421072, "end": 0.662125 }
+    ]
+  },
+  "ඔලුව": {
+    "duration_s": 0.682562,
+    "phonemes": [
+      { "symbol": "ඔ", "start": 0.0, "end": 0.251028 },
+      { "symbol": "ලු", "start": 0.251028, "end": 0.463704 },
+      { "symbol": "ව", "start": 0.463704, "end": 0.682562 }
+    ]
+  },
+  "අහස": {
+    "duration_s": 0.735187,
+    "phonemes": [
+      { "symbol": "අ", "start": 0.0, "end": 0.211104 },
+      { "symbol": "හ", "start": 0.211104, "end": 0.357151 },
+      { "symbol": "ස", "start": 0.357151, "end": 0.735187 }
+    ]
+  },
+  "ගස": {
+    "duration_s": 0.643188,
+    "phonemes": [
+      { "symbol": "ග", "start": 0.0, "end": 0.227919 },
+      { "symbol": "ස", "start": 0.227919, "end": 0.643188 }
+    ]
+  },
+  "කහ": {
+    "duration_s": 0.541125,
+    "phonemes": [
+      { "symbol": "ක", "start": 0.0, "end": 0.224578 },
+      { "symbol": "හ", "start": 0.224578, "end": 0.541125 }
+    ]
+  },
+  "සබන්": {
+    "duration_s": 0.670500,
+    "phonemes": [
+      { "symbol": "ස", "start": 0.0, "end": 0.194481 },
+      { "symbol": "බ", "start": 0.194481, "end": 0.436818 },
+      { "symbol": "න්", "start": 0.436818, "end": 0.670500 }
+    ]
+  },
+  "අයිස්ක්‍රීම්": {
+    "duration_s": 0.845625,
+    "phonemes": [
+      { "symbol": "අ", "start": 0.0, "end": 0.110781 },
+      { "symbol": "යි", "start": 0.110781, "end": 0.248804 },
+      { "symbol": "ස්", "start": 0.248804, "end": 0.479447 },
+      { "symbol": "ක්‍රී", "start": 0.479447, "end": 0.635631 },
+      { "symbol": "ම්", "start": 0.635631, "end": 0.845625 }
+    ]
+  },
+  "සපත්තුව": {
+    "duration_s": 0.821562,
+    "phonemes": [
+      { "symbol": "ස", "start": 0.0, "end": 0.154706 },
+      { "symbol": "ප", "start": 0.154706, "end": 0.262002 },
+      { "symbol": "ත්", "start": 0.262002, "end": 0.484079 },
+      { "symbol": "තු", "start": 0.484079, "end": 0.606347 },
+      { "symbol": "ව", "start": 0.606347, "end": 0.821562 }
+    ]
+  },
+  "ප්‍රශ්න": {
+    "duration_s": 0.718063,
+    "phonemes": [
+      { "symbol": "ප්‍ර", "start": 0.0, "end": 0.223045 },
+      { "symbol": "ශ්", "start": 0.223045, "end": 0.495367 },
+      { "symbol": "න", "start": 0.495367, "end": 0.718063 }
+    ]
+  },
+  "ක්‍රීඩාව": {
+    "duration_s": 0.652375,
+    "phonemes": [
+      { "symbol": "ක්‍රී", "start": 0.0, "end": 0.301228 },
+      { "symbol": "ඩා", "start": 0.301228, "end": 0.473558 },
+      { "symbol": "ව", "start": 0.473558, "end": 0.652375 }
+    ]
+  }
+}
